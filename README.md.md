@@ -38,3 +38,10 @@ Click the Refresh icon in STM32CubeProgrammer until the Port changes from "No DF
 
 ![image](https://user-images.githubusercontent.com/28210652/215534077-767807ee-3d44-4763-bd81-6051da81a81a.png)
 
+After the connection is successful, click the Download button to start downloading the klipper.bin file to your Manta. Once the download is complete, a pop-up window indication completion will appear. Click the Disconnect button and unplug the USB-C cable from the Manta. 
+
+![image](https://user-images.githubusercontent.com/28210652/215534987-42bc2d35-0194-4c2e-a036-cf0c2877592a.png)
+
+Remove the VUSB jumper and place it on the 120R header and connect your can H/L cable to either of the two CAN ports on the Manta. 
+
+![M8P 120R](https://user-images.githubusercontent.com/28210652/215535666-b0d09a75-7a57-4c9f-aed4-6c9c23ce929f.png)

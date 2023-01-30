@@ -18,7 +18,9 @@ Configure according to the below image:
 
 ![unnamed](https://user-images.githubusercontent.com/28210652/215528034-651cec4b-9140-4e14-a938-4ec0894d8b7f.png)
 
-Press 'Q' then 'Y' to quit and save the config.
+Press 'Q' then 'Y' to quit and save the config, then build the firmware.
+
+`make`
 
 Use a program like WinSCP to pull the newly-created klipper.bin from the /out folder to your PC. 
 
